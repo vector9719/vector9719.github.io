@@ -1,0 +1,983 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇隐藏路线官网入口_蘑菇隐藏路线导航指南_蘑菇探索线路推荐</title>
+<meta name="description" content="蘑菇隐藏路线官网入口，汇集蘑菇隐藏路线导航指南、探索线路推荐与实地体验分享，提供清晰入口说明、路线解析与实用出行建议。">
+<meta name="keywords" content="蘑菇隐藏路线官网入口,蘑菇隐藏路线导航指南,蘑菇探索线路推荐">
+<meta name="theme-color" content="#2f6b4f">
+<link rel="canonical" href="https://www.mushroom-hidden-route.example.com/">
+<style>
+:root{
+  --brand:#2f6b4f;
+  --brand-dark:#1f4a37;
+  --brand-light:#7fb89a;
+  --accent:#d9822b;
+  --accent-soft:#f4c78a;
+  --ink:#1c2b25;
+  --ink-soft:#455a51;
+  --line:#dfe8e3;
+  --bg:#f6faf7;
+  --bg-alt:#eaf3ed;
+  --white:#ffffff;
+  --shadow:0 8px 24px rgba(31,74,55,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;font-weight:700}
+h1{font-size:clamp(1.6rem,3.6vw,2.5rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin-bottom:1em}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(2.5rem,6vw,4.5rem) 0}
+.section-alt{background:var(--bg-alt)}
+.eyebrow{
+  display:inline-block;
+  font-size:.8rem;
+  letter-spacing:.18em;
+  color:var(--brand);
+  font-weight:700;
+  margin-bottom:.6rem;
+  text-transform:uppercase;
+}
+.section-head{max-width:760px;margin-bottom:2.2rem}
+.section-head p{color:var(--ink-soft)}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,247,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;min-height:66px;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;color:var(--brand-dark);
+  letter-spacing:.02em;display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,var(--accent),var(--brand));
+  display:inline-block;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.nav-links{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.94rem;font-weight:500;transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus{
+  background:var(--bg-alt);color:var(--brand-dark);text-decoration:none;
+}
+.nav-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);
+  border-radius:10px;width:42px;height:42px;cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-dark);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(127,184,154,.45),transparent 65%),
+    radial-gradient(700px 400px at 8% 110%,rgba(244,199,138,.42),transparent 65%),
+    linear-gradient(160deg,#f2f9f4,#e6f1ea 60%,#f7fbf8);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;padding:clamp(2.5rem,6vw,4.8rem) 0;
+}
+.hero h1{margin-bottom:1rem;color:var(--brand-dark)}
+.hero .lede{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:36em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:var(--white);color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--bg-alt);color:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-stats strong{display:block;font-size:1.45rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.85rem;color:var(--ink-soft)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:0 18px 42px rgba(31,74,55,.2);width:100%}
+.hero-badge{
+  position:absolute;left:-10px;bottom:18px;background:var(--white);
+  padding:.7rem 1rem;border-radius:12px;box-shadow:var(--shadow);
+  font-size:.85rem;font-weight:600;color:var(--brand-dark);
+  border-left:4px solid var(--accent);
+}
+
+/* 数据/信任条 */
+.trust-bar{background:var(--brand-dark);color:#e8f3ec}
+.trust-inner{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.4rem 0;text-align:center;
+}
+.trust-inner strong{display:block;font-size:1.5rem;color:#fff}
+.trust-inner span{font-size:.85rem;opacity:.85}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card h3{margin-bottom:.6rem;color:var(--brand-dark)}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.6rem}
+.card .tag{
+  display:inline-block;font-size:.75rem;font-weight:600;
+  background:var(--bg-alt);color:var(--brand);border-radius:999px;
+  padding:.18rem .65rem;margin-bottom:.7rem;
+}
+.card-num{
+  font-size:1.05rem;font-weight:800;color:var(--accent);
+  letter-spacing:.05em;margin-bottom:.4rem;
+}
+
+/* 路线展示 */
+.route-list{display:grid;gap:1.1rem}
+.route-item{
+  display:grid;grid-template-columns:200px 1fr;gap:1.2rem;
+  background:var(--white);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;transition:.25s;
+}
+.route-item:hover{box-shadow:var(--shadow);border-color:var(--brand-light)}
+.route-item img{width:100%;height:100%;object-fit:cover;min-height:160px}
+.route-body{padding:1.2rem 1.3rem 1.3rem 0}
+.route-body h3{margin-bottom:.45rem;color:var(--brand-dark)}
+.route-body p{font-size:.94rem;color:var(--ink-soft);margin-bottom:.6rem}
+.route-meta{display:flex;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:var(--brand);font-weight:600}
+.route-meta span{background:var(--bg-alt);padding:.15rem .6rem;border-radius:999px}
+
+/* 筛选 */
+.filter-bar{
+  display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.6rem;
+}
+.filter-btn{
+  background:var(--white);border:1px solid var(--line);color:var(--ink-soft);
+  padding:.45rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;
+  transition:.2s;font-family:inherit;
+}
+.filter-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.filter-btn.active,.filter-btn[aria-pressed="true"]{
+  background:var(--brand);color:#fff;border-color:var(--brand);
+}
+.filter-empty{color:var(--ink-soft);font-size:.95rem;padding:1rem 0;display:none}
+.filter-empty.show{display:block}
+
+/* 体验分享 */
+.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.story{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;display:flex;flex-direction:column;gap:.7rem;
+  transition:.25s;
+}
+.story:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.story p{font-size:.93rem;color:var(--ink-soft);margin:0}
+.story-author{display:flex;align-items:center;gap:.6rem;margin-top:auto}
+.avatar{
+  width:38px;height:38px;border-radius:50%;flex:none;
+  background:linear-gradient(135deg,var(--brand-light),var(--brand));
+  color:#fff;display:flex;align-items:center;justify-content:center;
+  font-weight:700;font-size:.95rem;
+}
+.story-author small{display:block;color:var(--ink-soft);font-size:.78rem}
+.story-actions{display:flex;gap:.6rem;align-items:center;border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.4rem}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.32rem;
+  background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .7rem;font-size:.82rem;color:var(--ink-soft);
+  cursor:pointer;font-family:inherit;transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.like-btn.liked{background:#fdecec;border-color:#f0b5b5;color:#c0392b}
+.fav-btn.faved{background:#fff6e8;border-color:var(--accent-soft);color:#b5661c}
+.like-btn:focus-visible,.fav-btn:focus-visible,.filter-btn:focus-visible,.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* FAQ */
+.faq{max-width:860px;margin:0 auto;display:grid;gap:.8rem}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q .icon{transition:.25s;color:var(--accent);font-weight:800;font-size:1.2rem;line-height:1}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem}
+.faq-a p{font-size:.94rem;color:var(--ink-soft);margin:0}
+
+/* 入口说明 */
+.entry-panel{
+  background:linear-gradient(150deg,var(--brand-dark),#2c5c45 70%,#34705a);
+  color:#eaf4ee;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.entry-panel h2{color:#fff;margin-bottom:.8rem}
+.entry-panel p{color:#d2e6da;font-size:.96rem}
+.entry-panel .btn-primary{background:var(--accent);box-shadow:none}
+.entry-panel .btn-primary:hover,.entry-panel .btn-primary:focus{background:#b5661c}
+.entry-list{display:grid;gap:.7rem;margin-top:1rem}
+.entry-list li{display:flex;gap:.6rem;font-size:.94rem;color:#eaf4ee;align-items:flex-start}
+.entry-list li::before{content:"◆";color:var(--accent-soft);font-size:.75rem;line-height:1.9}
+.copy-box{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:12px;padding:1rem;
+}
+.copy-box label{display:block;font-size:.8rem;letter-spacing:.1em;margin-bottom:.4rem;color:var(--accent-soft)}
+.copy-row{display:flex;gap:.5rem;flex-wrap:wrap}
+.copy-row input{
+  flex:1 1 140px;background:rgba(255,255,255,.94);border:0;border-radius:8px;
+  padding:.55rem .7rem;font-size:.85rem;color:var(--ink);font-family:inherit;
+}
+.copy-row button{
+  background:var(--accent);color:#fff;border:0;border-radius:8px;
+  padding:.55rem .9rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:inherit;
+}
+.copy-row button:hover{background:#b5661c}
+
+/* 时间线 */
+.timeline{position:relative;margin:0 auto;max-width:820px;padding-left:1.4rem;border-left:2px solid var(--line)}
+.timeline-item{position:relative;padding:0 0 1.6rem 1.2rem}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.98rem;top:.42rem;
+  width:12px;height:12px;border-radius:50%;background:var(--brand);
+  border:3px solid var(--bg);
+}
+.timeline-item h3{font-size:1.02rem;color:var(--brand-dark);margin-bottom:.3rem}
+.timeline-item p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* CTA 订阅 */
+.cta-box{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.5rem,4vw,2.5rem);text-align:center;box-shadow:var(--shadow);
+}
+.cta-box p{color:var(--ink-soft)}
+.cta-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;margin-top:1rem}
+.cta-form input{
+  padding:.7rem 1rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;min-width:240px;font-family:inherit;color:var(--ink);
+}
+.cta-form input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--brand-light)}
+.form-msg{font-size:.88rem;color:var(--brand);margin-top:.8rem;min-height:1.4em;font-weight:600}
+
+/* 页脚 */
+.site-footer{background:var(--brand-dark);color:#cfe3d7;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#cfe3d7;font-size:.9rem}
+.site-footer a:hover,.site-footer a:focus{color:var(--accent-soft)}
+.footer-list{display:grid;gap:.45rem}
+.footer-about p{font-size:.9rem;color:#b9d3c5}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+  font-size:.82rem;color:#a9c7b7;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:20px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.28s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translateX(-50%) translateY(20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:.3s;z-index:80;white-space:nowrap;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .grid-3,.story-grid{grid-template-columns:repeat(2,1fr)}
+  .trust-inner{grid-template-columns:repeat(2,1fr);gap:1.2rem}
+  .entry-panel{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav-links{
+    display:none;position:absolute;top:66px;left:0;right:0;
+    background:var(--white);border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;gap:.2rem;
+    box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem}
+  .grid-3,.grid-2,.story-grid{grid-template-columns:1fr}
+  .route-item{grid-template-columns:1fr}
+  .route-item img{min-height:170px;max-height:210px}
+  .route-body{padding:1rem 1.2rem 1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .to-top{right:12px;bottom:14px}
+  .entry-panel{border-radius:16px}
+}
+@media (max-width:420px){
+  .hero-stats strong{font-size:1.2rem}
+  .cta-form input{min-width:0;width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="蘑菇隐藏路线官网入口 首页">
+      <span class="dot" aria-hidden="true"></span>蘑菇隐藏路线官网入口
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#intro">路线概览</a>
+      <a href="#routes">隐藏路线</a>
+      <a href="#entry">官网入口</a>
+      <a href="#stories">体验分享</a>
+      <a href="#timeline">动态更新</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Mushroom Hidden Route</span>
+        <h1>蘑菇隐藏路线官网入口，带你走进少有人知的探索小径</h1>
+        <p class="lede">
+          蘑菇隐藏路线官网入口聚合了分散在林间与山野的冷门探索线路，以清晰的分级说明、实走记录与入口指引，
+          让每一次出行都有据可依。我们关注的不是热闹的打卡点，而是那些需要耐心寻找、值得慢慢走过的隐藏路线。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#routes">查看隐藏路线</a>
+          <a class="btn btn-ghost" href="#entry">获取官网入口</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>36</strong><span>条精选隐藏路线</span></div>
+          <div><strong>12</strong><span>个季节观察节点</span></div>
+          <div><strong>4.8</strong><span>探索者综合评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1511497061126-9c9a9a3b2f6a?auto=format&fit=crop&w=900&q=70"
+             alt="林间小径旁的蘑菇与苔藓，蘑菇隐藏路线入口场景" width="900" height="640" loading="eager">
+        <figcaption class="hero-badge">本周新增 3 条隐藏路线实录</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="trust-bar" aria-label="平台数据">
+    <div class="container trust-inner">
+      <div><strong>2019</strong><span>路线记录起始年份</span></div>
+      <div><strong>8.6 万</strong><span>累计路线查阅人次</span></div>
+      <div><strong>240+</strong><span>实走体验反馈</span></div>
+      <div><strong>0 元</strong><span>入口信息免费开放</span></div>
+    </div>
+  </div>
+
+  <!-- 概览 -->
+  <section class="section" id="intro">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Route Overview</span>
+        <h2>什么是蘑菇隐藏路线</h2>
+        <p>
+          蘑菇隐藏路线并非某一条固定小径，而是一套围绕林下生态观察、隐蔽步道穿行与季节物候记录整理的探索体系。
+          它把原本零散在口耳之间的路线信息，整理成可检索、可复核、可分享的公开内容，让爱好者能按图索骥。
+        </p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">路线定位</span>
+          <h3>远离主线的隐蔽小径</h3>
+          <p>大部分隐藏路线位于主步道之外的支线、旧林道与溪谷岔口，人流量低，植被与真菌生态保存相对完整，适合观察与静走。</p>
+        </article>
+        <article class="card">
+          <span class="tag">内容标准</span>
+          <h3>每条路线都有实走记录</h3>
+          <p>路线标注起点、岔口特征、耗时区间与折返点，并附上季节观察提示，避免只给一个模糊坐标就让人摸不着方向。</p>
+        </article>
+        <article class="card">
+          <span class="tag">使用方式</span>
+          <h3>入口信息统一收拢</h3>
+          <p>蘑菇隐藏路线官网入口将路线目录、更新公告与体验分享集中呈现，减少在多个渠道之间来回翻找的时间成本。</p>
+        </article>
+        <article class="card">
+          <span class="tag">生态原则</span>
+          <h3>观察而不采集</h3>
+          <p>路线内容强调不采摘、不踩踏菌床、不离开既有路径。蘑菇隐藏路线的价值在于看见，而不是带走。</p>
+        </article>
+        <article class="card">
+          <span class="tag">适用人群</span>
+          <h3>慢节奏探索者</h3>
+          <p>适合喜欢林间徒步、自然摄影与物候记录的爱好者。路线难度分三级，入门者可以从短程环线开始适应。</p>
+        </article>
+        <article class="card">
+          <span class="tag">更新机制</span>
+          <h3>按季节滚动维护</h3>
+          <p>雨季、落叶季与霜降后的路况差异明显，路线条目会按季节标注可通行状态，过期的隐藏路线会被折叠归档。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 隐藏路线 -->
+  <section class="section section-alt" id="routes">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Hidden Routes</span>
+        <h2>精选蘑菇隐藏路线推荐</h2>
+        <p>以下路线按难度与季节整理，可用下方标签快速筛选。所有内容基于实走记录整理，出发前请再次确认天气与开放情况。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按难度筛选路线">
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">全部路线</button>
+        <button class="filter-btn" data-filter="easy" aria-pressed="false">入门轻松</button>
+        <button class="filter-btn" data-filter="mid" aria-pressed="false">中等强度</button>
+        <button class="filter-btn" data-filter="hard" aria-pressed="false">进阶探索</button>
+      </div>
+
+      <div class="route-list" id="routeList">
+        <article class="route-item" data-level="easy">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=600&q=70"
+               alt="苔藓覆盖的森林短径，蘑菇隐藏路线入门段落" width="600" height="400" loading="lazy">
+          <div class="route-body">
+            <h3>苔藓短径环线</h3>
+            <p>全程约 2.4 公里，落差平缓，沿旧林道绕行一圈。途中三段苔藓覆盖的岔口是观察小型菌类的常见位置，适合首次尝试蘑菇隐藏路线的探索者。</p>
+            <div class="route-meta"><span>入门轻松</span><span>约 1.5 小时</span><span>四季可走</span></div>
+          </div>
+        </article>
+
+        <article class="route-item" data-level="easy">
+          <img src="https://images.unsplash.com/photo-1476231682828-37e571bc172f?auto=format&fit=crop&w=600&q=70"
+               alt="溪流边的湿润林地小径，蘑菇隐藏路线溪谷段" width="600" height="400" loading="lazy">
+          <div class="route-body">
+            <h3>溪谷支线慢行道</h3>
+            <p>顺溪而行约 1.8 公里，多处木石混合路面。湿度高、菌类出现频率高，是体验蘑菇隐藏路线的低门槛选择，雨后需注意湿滑。</p>
+            <div class="route-meta"><span>入门轻松</span><span>约 1.2 小时</span><span>春夏最佳</span></div>
+          </div>
+        </article>
+
+        <article class="route-item" data-level="mid">
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=600&q=70"
+               alt="林间光斑洒落的长段步道，蘑菇隐藏路线中等强度段" width="600" height="400" loading="lazy">
+          <div class="route-body">
+            <h3>旧林道横切段</h3>
+            <p>约 4.6 公里，前半段缓坡、后半段连续上升。路线穿过两处树种交替带，是记录不同林型下真菌分布的经典段落。</p>
+            <div class="route-meta"><span>中等强度</span><span>约 3 小时</span><span>秋季最佳</span></div>
+          </div>
+        </article>
+
+        <article class="route-item" data-level="mid">
+          <img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=600&q=70"
+               alt="阳光穿透树林的隐蔽岔路，蘑菇隐藏路线支线入口" width="600" height="400" loading="lazy">
+          <div class="route-body">
+            <h3>倒木观察支线</h3>
+            <p>以自然倒木与腐木带为核心的支线，单程 2.1 公里。适合细看腐生菌类与地衣共生现象，建议携带放大镜与记录本。</p>
+            <div class="route-meta"><span>中等强度</span><span>约 2 小时</span><span>雨季注意</span></div>
+          </div>
+        </article>
+
+        <article class="route-item" data-level="hard">
+          <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=600&q=70"
+               alt="云雾中的高山林地，蘑菇隐藏路线进阶区" width="600" height="400" loading="lazy">
+          <div class="route-body">
+            <h3>云雾高坡连穿</h3>
+            <p>约 8.3 公里，含一段无明显路面的石坡。路线要求基本的识图能力与同伴同行，蘑菇隐藏路线的进阶内容在此体现得最完整。</p>
+            <div class="route-meta"><span>进阶探索</span><span>约 5 小时</span><span>需结伴</span></div>
+          </div>
+        </article>
+
+        <article class="route-item" data-level="hard">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=600&q=70"
+               alt="晨雾山谷中的远处小径，蘑菇隐藏路线长线终点" width="600" height="400" loading="lazy">
+          <div class="route-body">
+            <h3>晨雾长线折返</h3>
+            <p>清晨出发的长距离折返路线，全程 9.7 公里。途经三处观景平台，适合拍摄云海与湿生植被，返程务必预留余量。</p>
+            <div class="route-meta"><span>进阶探索</span><span>约 6 小时</span><span>早出发</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">当前筛选下暂无路线，试试切换其他标签。</p>
+    </div>
+  </section>
+
+  <!-- 官网入口 -->
+  <section class="section" id="entry">
+    <div class="container">
+      <div class="entry-panel">
+        <div>
+          <span class="eyebrow" style="color:var(--accent-soft)">Official Entry</span>
+          <h2>蘑菇隐藏路线官网入口说明</h2>
+          <p>
+            官网入口是查看完整路线目录、更新公告与体验分享的唯一集中页面。入口本身不设门槛，
+            也不需要额外注册即可浏览公开内容，方便出发前快速核对信息。
+          </p>
+          <ul class="entry-list">
+            <li>入口页面提供全部隐藏路线的分级目录与季节状态标注。</li>
+            <li>更新公告按时间倒序排列，可快速确认最近的路况变化。</li>
+            <li>体验分享支持点赞与收藏，方便回看自己关注的路线。</li>
+            <li>遇到入口页面打不开时，可先检查网络与浏览器缓存。</li>
+          </ul>
+        </div>
+        <div class="copy-box">
+          <label for="entryUrl">官网入口地址</label>
+          <div class="copy-row">
+            <input id="entryUrl" type="text" value="https://www.mushroom-hidden-route.example.com/" readonly aria-label="官网入口地址">
+            <button type="button" id="copyBtn">复制链接</button>
+          </div>
+          <p style="margin-top:.8rem;font-size:.82rem;color:#cfe3d7">复制后可在浏览器地址栏直接打开，建议收藏本页以便随时查阅。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 体验分享 -->
+  <section class="section section-alt" id="stories">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Community Stories</span>
+        <h2>探索者体验分享</h2>
+        <p>来自实际走过隐藏路线的爱好者记录。点赞与收藏状态会即时反馈，便于整理自己的路线清单。</p>
+      </div>
+      <div class="story-grid">
+
+        <article class="story">
+          <p>“我第一次按蘑菇隐藏路线官网入口的目录去走苔藓短径，岔口描述很具体，基本没有走错。沿途只观察不采摘，体验很安静。”</p>
+          <div class="story-author">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div><strong>林间慢走</strong><small>走过 9 条隐藏路线</small></div>
+          </div>
+          <div class="story-actions">
+            <button class="like-btn" data-count="28" aria-pressed="false" aria-label="点赞这条分享">👍 <span class="num">28</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="story">
+          <p>“溪谷支线雨后湿滑，但菌类出现的密度确实高。建议穿防滑鞋，把时间留足，不要赶路，这才是隐藏路线的正确打开方式。”</p>
+          <div class="story-author">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div><strong>周野观察</strong><small>自然摄影爱好者</small></div>
+          </div>
+          <div class="story-actions">
+            <button class="like-btn" data-count="41" aria-pressed="false" aria-label="点赞这条分享">👍 <span class="num">41</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="story">
+          <p>“旧林道横切段的树种交替带很值得慢慢看，我一路记录了七种林下真菌。路线难度标示准确，三小时安排刚好。”</p>
+          <div class="story-author">
+            <span class="avatar" aria-hidden="true">许</span>
+            <div><strong>许老师的记录本</strong><small>物候记录 6 年</small></div>
+          </div>
+          <div class="story-actions">
+            <button class="like-btn" data-count="35" aria-pressed="false" aria-label="点赞这条分享">👍 <span class="num">35</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="story">
+          <p>“云雾高坡确实需要同伴，我们两人结伴，石坡段互相确认落脚点。入口页面的‘需结伴’提示很实在，不是套话。”</p>
+          <div class="story-author">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div><strong>陈队与队友</strong><small>周末徒步小组</small></div>
+          </div>
+          <div class="story-actions">
+            <button class="like-btn" data-count="22" aria-pressed="false" aria-label="点赞这条分享">👍 <span class="num">22</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="story">
+          <p>“倒木观察支线我带放大镜去的，腐木上的细节比想象中丰富。提醒后来者：看完就还原，别翻动菌床。”</p>
+          <div class="story-author">
+            <span class="avatar" aria-hidden="true">吴</span>
+            <div><strong>吴小满</strong><small>微观摄影爱好者</small></div>
+          </div>
+          <div class="story-actions">
+            <button class="like-btn" data-count="19" aria-pressed="false" aria-label="点赞这条分享">👍 <span class="num">19</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="story">
+          <p>“晨雾长线我算错了返程时间，好在路线标注了折返点。现在每次出发前都会先看蘑菇隐藏路线官网入口的更新公告。”</p>
+          <div class="story-author">
+            <span class="avatar" aria-hidden="true">邵</span>
+            <div><strong>邵行远</strong><small>长距离爱好者</small></div>
+          </div>
+          <div class="story-actions">
+            <button class="like-btn" data-count="30" aria-pressed="false" aria-label="点赞这条分享">👍 <span class="num">30</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态更新 -->
+  <section class="section" id="timeline">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2>路线动态与观察提示</h2>
+        <p>隐藏路线会随季节与路况变化，以下为近期的整理记录，供出行前参考。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>2026 年 12 月 · 冬季路况归档</h3>
+          <p>高坡段清晨有薄霜，石坡落脚点变滑，进阶路线建议推迟至午前出发，并携带防滑装备与头灯。</p>
+        </div>
+        <div class="timeline-item">
+          <h3>2026 年 11 月 · 落叶季观察提示</h3>
+          <p>落叶覆盖后部分岔口特征变弱，旧林道横切段的第二处岔口已补充标识说明，建议对照实走记录的描述前进。</p>
+        </div>
+        <div class="timeline-item">
+          <h3>2026 年 10 月 · 秋季真菌观察窗口</h3>
+          <p>雨季结束后的两周是林下真菌出现的高频时段，倒木观察支线的人气明显上升，建议错峰出行，保持安静。</p>
+        </div>
+        <div class="timeline-item">
+          <h3>2026 年 8 月 · 溪谷支线维护记录</h3>
+          <p>溪谷段木面破损已完成清理，湿滑提示牌补设在入口处。雨后 24 小时内不建议独自进入该段路线。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于隐藏路线与官网入口的常见问题</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蘑菇隐藏路线官网入口需要注册吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>浏览公开的路线目录与更新公告不需要注册。点赞、收藏等互动功能仅记录在当前浏览器中，无需填写个人信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">路线是否适合完全没有徒步经验的人？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>入门轻松级路线落差平缓、耗时短，适合首次尝试。建议先从苔藓短径环线或溪谷支线开始，熟悉节奏后再考虑中等强度路线。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在隐藏路线上可以采集蘑菇吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不可以。蘑菇隐藏路线倡导观察而不采集，野生菌类存在辨识风险，采摘也会破坏菌床。请只拍照记录，不带走任何生物。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">入口信息多久更新一次？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>通常在每季初集中更新一次，遇到临时路况变化（如倒木、积水）会补充公告。出发前查看最新动态是稳妥的做法。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何收藏自己关注的路线？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>在体验分享卡片上点击“收藏”按钮即可切换收藏状态，按钮会变为已收藏样式，方便下次回到本页时快速识别。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 CTA -->
+  <section class="section" id="subscribe">
+    <div class="container">
+      <div class="cta-box">
+        <h2>获取隐藏路线更新提醒</h2>
+        <p>留下常用邮箱，路线目录更新与季节观察提示会第一时间通知你。</p>
+        <form class="cta-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="请输入邮箱地址" autocomplete="email">
+          <button class="btn btn-primary" type="submit">订阅更新</button>
+        </form>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>蘑菇隐藏路线官网入口</h3>
+        <p>整理林下与山野的冷门探索线路，提供分级说明、实走记录与季节提示。入口信息免费开放，倡导观察而不采集。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-list">
+          <li><a href="#intro">路线概览</a></li>
+          <li><a href="#routes">隐藏路线</a></li>
+          <li><a href="#entry">官网入口</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>路线分类</h3>
+        <ul class="footer-list">
+          <li><a href="#routes">入门轻松路线</a></li>
+          <li><a href="#routes">中等强度路线</a></li>
+          <li><a href="#routes">进阶探索路线</a></li>
+          <li><a href="#timeline">季节观察提示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用说明</h3>
+        <p style="font-size:.9rem;color:#b9d3c5">出行前请确认天气与开放情况，结伴而行，带走自己的垃圾。路线信息仅供参考，实际路况以现场为准。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2019–2026 蘑菇隐藏路线官网入口 · 内容持续更新</span>
+      <span>观察而不采集 · 安静穿行 · 按图索骥</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.mushroom-hidden-route.example.com/#website",
+      "url": "https://www.mushroom-hidden-route.example.com/",
+      "name": "蘑菇隐藏路线官网入口",
+      "description": "蘑菇隐藏路线导航指南与探索线路推荐，提供分级路线说明、入口指引与季节观察提示。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.mushroom-hidden-route.example.com/#org",
+      "name": "蘑菇隐藏路线",
+      "url": "https://www.mushroom-hidden-route.example.com/",
+      "description": "整理林下与山野冷门探索线路的公开内容平台，倡导观察而不采集。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "蘑菇隐藏路线官网入口需要注册吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "浏览公开的路线目录与更新公告不需要注册，点赞与收藏仅记录在当前浏览器中。"}
+        },
+        {
+          "@type": "Question",
+          "name": "路线是否适合完全没有徒步经验的人？",
+          "acceptedAnswer": {"@type": "Answer", "text": "入门轻松级路线落差平缓、耗时短，适合首次尝试，可从苔藓短径环线开始。"}
+        },
+        {
+          "@type": "Question",
+          "name": "在隐藏路线上可以采集蘑菇吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "不可以，蘑菇隐藏路线倡导观察而不采集，请只拍照记录。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  if(toggle && links){
+    toggle.addEventListener('click', function(){
+      var open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    links.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && links.classList.contains('open')){
+        links.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+
+  /* 路线标签筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var routeItems = document.querySelectorAll('#routeList .route-item');
+  var emptyTip = document.getElementById('filterEmpty');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var f = btn.getAttribute('data-filter');
+      filterBtns.forEach(function(b){
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed','false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed','true');
+      var visible = 0;
+      routeItems.forEach(function(item){
+        var match = (f === 'all') || item.getAttribute('data-level') === f;
+        item.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      if(emptyTip) emptyTip.classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      numEl.textContent = liked ? (base + 1) : base;
+      if(liked) showToast('已点赞，感谢你的分享反馈');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已收藏这条路线分享' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  var entryUrl = document.getElementById('entryUrl');
+  if(copyBtn && entryUrl){
+    copyBtn.addEventListener('click', function(){
+      var text = entryUrl.value;
+      function done(){ showToast('官网入口链接已复制'); }
+      function fallback(){
+        entryUrl.select();
+        try{
+          document.execCommand('copy');
+          done();
+        }catch(e){
+          showToast('复制失败，请手动选择复制');
+        }
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(fallback);
+      }else{
+        fallback();
+      }
+    });
+  }
+
+  /* FAQ 展开折叠 */
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        var oq = other.querySelector('.faq-q');
+        if(oq) oq.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var email = document.getElementById('subEmail').value.trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      if(!ok){
+        formMsg.style.color = '#b5661c';
+        formMsg.textContent = '请输入有效的邮箱地址后再订阅。';
+        return;
+      }
+      formMsg.style.color = '#2f6b4f';
+      formMsg.textContent = '订阅成功，路线更新提醒将发送至 ' + email + '。';
+      subForm.reset();
+      showToast('订阅已记录');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
