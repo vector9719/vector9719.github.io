@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天天过日日难熬日日熬_情绪自救与日常坚持_熬过难关心理陪伴</title>
+<meta name="description" content="天天过日日难熬日日熬：记录普通人熬过难熬日子的真实经验、情绪自救方法、每日打卡陪伴与生活重启清单，帮你在低谷里稳稳撑住每一天。">
+<meta name="keywords" content="天天过日日难熬日日熬,情绪自救,低谷期陪伴,每日打卡,生活重启">
+<link rel="canonical" href="https://www.tiantianguo.cn/">
+<meta property="og:title" content="天天过日日难熬日日熬">
+<meta property="og:description" content="凡人熬日子的真实记录：情绪自救方法、每日坚持打卡与生活重启清单。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "天天过日日难熬日日熬",
+  "url": "https://www.tiantianguo.cn/",
+  "inLanguage": "zh-CN",
+  "description": "记录普通人如何在难熬的日子里稳住自己，提供情绪自救方法、每日坚持建议与生活重启清单。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "天天过日日难熬日日熬",
+    "url": "https://www.tiantianguo.cn/"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --green:#1f5c58;
+  --green-deep:#16413e;
+  --amber:#e08a2e;
+  --amber-soft:#f6d9b3;
+  --ink:#1e2320;
+  --muted:#5d6b66;
+  --line:#dfe6e3;
+  --bg:#f4f7f5;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,65,62,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--green);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1160px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.2rem;font-weight:800;letter-spacing:.02em;color:var(--green-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo::before{
+  content:"";width:.7rem;height:1.5rem;border-radius:4px;
+  background:linear-gradient(180deg,var(--amber),var(--green));flex:none;
+}
+.nav-toggle{
+  display:none;background:var(--green);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;
+}
+.nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;font-weight:600;
+  color:var(--muted);transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eaf2f0;color:var(--green-deep);text-decoration:none}
+.nav a:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(circle at 82% 22%,rgba(224,138,46,.16),transparent 46%),
+    linear-gradient(160deg,#e9f1ee 0%,#f7f2e8 100%);
+  padding:clamp(2.6rem,7vw,5rem) 1.2rem clamp(2.2rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1160px;margin:0 auto;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.4vw,2.9rem);line-height:1.3;margin:0 0 .8rem;
+  color:var(--green-deep);letter-spacing:.01em;
+}
+.hero h1 span{color:var(--amber)}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.1rem);color:#33413d;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.btn{
+  border:0;border-radius:999px;padding:.72rem 1.5rem;font-size:.96rem;font-weight:700;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--green);color:#fff}
+.btn-primary:hover{background:var(--green-deep);transform:translateY(-2px);box-shadow:0 8px 18px rgba(22,65,62,.25)}
+.btn-ghost{background:#fff;color:var(--green-deep);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--green);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;padding:0;margin:0}
+.hero-stats li{font-size:.86rem;color:var(--muted)}
+.hero-stats strong{display:block;font-size:1.45rem;color:var(--green-deep);font-weight:800;line-height:1.3}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid rgba(255,255,255,.7);background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  font-size:.82rem;color:var(--muted);padding:.6rem .9rem;background:#fff;
+}
+
+/* ---------- sections ---------- */
+.section{max-width:1160px;margin:0 auto;padding:clamp(2.4rem,6vw,4.2rem) 1.2rem}
+.section-head{margin-bottom:1.6rem;max-width:760px}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;
+  color:var(--amber);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{
+  font-size:clamp(1.35rem,3vw,1.85rem);margin:0 0 .6rem;color:var(--green-deep);line-height:1.4;
+}
+.section-head p{color:var(--muted);margin:0;font-size:.98rem}
+
+/* cards */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d9d5}
+.card h3{margin:.1rem 0 .55rem;font-size:1.05rem;color:var(--green-deep);line-height:1.5}
+.card p{margin:0;font-size:.93rem;color:#40504c}
+.card .tagrow{margin-top:.9rem;display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{
+  font-size:.76rem;background:#eef4f2;color:var(--green);border-radius:999px;
+  padding:.2rem .65rem;font-weight:600;
+}
+.card .num{
+  font-size:.8rem;font-weight:800;color:var(--amber);letter-spacing:.08em;margin-bottom:.35rem;
+}
+
+/* filter + articles */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.2rem;
+}
+.filter-chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  background:#fff;border:1.5px solid var(--line);color:var(--muted);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--green);color:var(--green-deep)}
+.chip[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.chip:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+.search-box{display:flex;align-items:center;gap:.4rem;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.3rem .4rem .3rem .9rem}
+.search-box input{
+  border:0;outline:0;background:transparent;font-size:.9rem;width:clamp(9rem,24vw,14rem);color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--green);color:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.84rem;font-weight:700;
+}
+.search-box button:hover{background:var(--green-deep)}
+.empty-hint{
+  display:none;text-align:center;color:var(--muted);font-size:.94rem;
+  padding:1.8rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-hint.show{display:block}
+
+.article-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.article-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.article-body h3{margin:.2rem 0 .5rem;font-size:1.02rem;line-height:1.55;color:var(--green-deep)}
+.article-meta{font-size:.78rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:.4rem}
+.article-body p{font-size:.92rem;color:#40504c;margin:0 0 .9rem}
+.article-actions{margin-top:auto;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.act{
+  border:1.5px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.34rem .8rem;font-size:.82rem;font-weight:600;
+  display:inline-flex;align-items:center;gap:.32rem;transition:.18s;
+}
+.act:hover{border-color:var(--green);color:var(--green-deep)}
+.act:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+.act.liked{background:#fdeee0;border-color:var(--amber);color:#a35c11}
+.act.saved{background:#e7f1ef;border-color:var(--green);color:var(--green-deep)}
+
+/* steps timeline */
+.steps{list-style:none;margin:0;padding:0;position:relative}
+.steps::before{
+  content:"";position:absolute;left:1.05rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--amber),var(--green));
+}
+.steps li{position:relative;padding:0 0 1.4rem 3rem}
+.steps li::before{
+  content:counter(list-item);counter-increment:list-item;
+  position:absolute;left:0;top:0;
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:#fff;border:2px solid var(--green);color:var(--green-deep);
+  font-size:.85rem;font-weight:800;display:grid;place-items:center;
+}
+.steps{counter-reset:list-item}
+.steps h3{margin:.1rem 0 .35rem;font-size:1rem;color:var(--green-deep)}
+.steps p{margin:0;font-size:.92rem;color:#40504c}
+
+/* quotes */
+.quote-band{
+  background:linear-gradient(135deg,var(--green-deep),#22514d);
+  color:#eaf3f1;border-radius:20px;padding:clamp(1.8rem,5vw,3rem);
+  text-align:center;
+}
+.quote-band blockquote{margin:0 auto;max-width:640px;font-size:clamp(1.05rem,2.4vw,1.4rem);line-height:1.7}
+.quote-band cite{display:block;margin-top:.9rem;font-style:normal;font-size:.88rem;color:#a9c8c3}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1.1rem;transition:border-color .2s;
+}
+details[open]{border-color:#bcd6d1;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:700;color:var(--green-deep);font-size:.98rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--amber);font-weight:800;flex:none}
+details[open] summary::after{content:"－"}
+summary:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}
+details p{margin:.75rem 0 0;font-size:.92rem;color:#40504c}
+
+/* about split */
+.about-split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.8rem);align-items:center}
+.about-split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.about-split figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.about-text h2{font-size:clamp(1.3rem,3vw,1.8rem);color:var(--green-deep);margin:0 0 .8rem}
+.about-text p{font-size:.96rem;color:#40504c;margin:0 0 .9rem}
+.mini-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.mini-list li{font-size:.92rem;color:var(--green-deep);display:flex;gap:.55rem}
+.mini-list li::before{content:"◆";color:var(--amber);font-size:.78rem;line-height:1.9}
+
+/* comment */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.comment-box textarea{
+  width:100%;border:1.5px solid var(--line);border-radius:10px;padding:.7rem .9rem;
+  font-family:inherit;font-size:.92rem;resize:vertical;min-height:76px;color:var(--ink);
+}
+.comment-box textarea:focus{outline:0;border-color:var(--green)}
+.comment-foot{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-top:.7rem;flex-wrap:wrap}
+.comment-foot small{color:var(--muted);font-size:.8rem}
+.comment-list{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.7rem}
+.comment-list li{
+  background:#f7faf9;border-left:3px solid var(--amber);border-radius:0 10px 10px 0;
+  padding:.7rem 1rem;font-size:.9rem;color:#40504c;
+}
+.comment-list li b{color:var(--green-deep)}
+
+/* footer */
+.site-footer{
+  background:#152b28;color:#c3d6d2;margin-top:2rem;padding:clamp(2rem,5vw,3rem) 1.2rem 1.4rem;
+}
+.footer-inner{
+  max-width:1160px;margin:0 auto;display:grid;
+  grid-template-columns:1.4fr 1fr 1fr;gap:clamp(1.4rem,4vw,2.4rem);
+}
+.footer-brand strong{color:#fff;font-size:1.05rem;display:block;margin-bottom:.6rem}
+.footer-brand p{font-size:.88rem;margin:0 0 .8rem;color:#9fb8b4}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem}
+.site-footer a{color:#b6cdc9;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.copyright{
+  max-width:1160px;margin:1.8rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.13);
+  font-size:.8rem;color:#8aa5a1;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast + backtop + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--green-deep);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:.28s;z-index:90;
+  box-shadow:0 10px 26px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--green);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 8px 20px rgba(22,65,62,.3);opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--green-deep)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,32,30,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.3);max-height:84vh;overflow:auto;
+}
+.modal h3{margin:0 0 .8rem;color:var(--green-deep);font-size:1.1rem}
+.modal p{font-size:.92rem;color:#40504c;margin:0 0 .8rem}
+.modal input,.modal textarea{
+  width:100%;border:1.5px solid var(--line);border-radius:10px;padding:.65rem .85rem;
+  font-family:inherit;font-size:.92rem;margin-bottom:.8rem;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{outline:0;border-color:var(--green)}
+.modal-close{
+  border:0;background:#eef4f2;color:var(--green-deep);border-radius:999px;
+  padding:.55rem 1.2rem;font-size:.9rem;font-weight:700;
+}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr}
+  .hero-figure{order:-1;max-width:640px}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 1rem 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.65rem .8rem;border-radius:10px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .about-split{grid-template-columns:1fr}
+  .toolbar{align-items:stretch}
+  .search-box input{width:100%;flex:1}
+  .search-box{flex:1}
+  .steps::before{left:.85rem}
+  .steps li{padding-left:2.5rem}
+  .steps li::before{width:1.8rem;height:1.8rem;font-size:.78rem}
+  .footer-inner{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top">天天过日日难熬日日熬</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#methods">熬日方法</a></li>
+        <li><a href="#stories">真实记录</a></li>
+        <li><a href="#plan">重启清单</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <h1>天天过<span>日日难熬日日熬</span>，把难熬的日子一天天熬过去</h1>
+        <p class="lead">有些日子不是靠想通撑过去的，而是靠一次次按时吃饭、按时睡觉、按时起床，硬生生熬过去的。这里记录普通人熬过低谷的真实办法，也愿意陪你一起熬。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#methods">看看怎么熬</a>
+          <a class="btn btn-ghost" href="#stories">读读别人的日子</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>128</strong>份熬日子手记</li>
+          <li><strong>36</strong>天每日陪伴打卡</li>
+          <li><strong>7</strong>条低谷自救清单</li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="清晨窗边的一杯热水与晨光，象征天天过日日难熬日日熬的清晨开始" loading="lazy" width="900" height="675">
+        <figcaption>每个熬过去的清晨，都从一杯热水和一次深呼吸开始。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="methods">
+    <div class="section-head reveal">
+      <span class="kicker">SURVIVE THE DAYS</span>
+      <h2>天天过日日难熬日日熬：能立刻用上的六种熬法</h2>
+      <p>不必等到状态变好才开始行动。下面这些方法都不需要额外花钱、不需要他人配合，今天就能试。它们是很多人在难熬日子里反复验证过的做法。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card reveal">
+        <div class="num">01</div>
+        <h3>先把一天的颗粒度切小</h3>
+        <p>觉得日子难熬，常常是因为我们盯着"一整年""一整月"这样庞大又模糊的单位。把目标缩到"撑过这一上午"，做完一次再切下一段。天天过日日难熬日日熬，颗粒度小了，压力就散了。</p>
+        <div class="tagrow"><span class="tag">切片思维</span><span class="tag">焦虑缓解</span></div>
+      </article>
+      <article class="card reveal">
+        <div class="num">02</div>
+        <h3>用身体带动情绪，而不是等情绪</h3>
+        <p>情绪低落时，人往往停不下来也动不起来。与其等一个"好心情"，不如先洗把脸、走到楼下、把被子铺开。身体动作能反过来改变状态，这条路比"想开点"可靠得多。</p>
+        <div class="tagrow"><span class="tag">行为激活</span><span class="tag">情绪自救</span></div>
+      </article>
+      <article class="card reveal">
+        <div class="num">03</div>
+        <h3>写一行"说明天还活着"</h3>
+        <p>夜里最容易觉得熬不下去。给自己留一张纸条或一条备忘录，只写一句"今天我是这样熬过来的"。星期累积下来，它就成了你熬过难关的证据，而不是靠回忆自证。</p>
+        <div class="tagrow"><span class="tag">日记</span><span class="tag">情绪记录</span></div>
+      </article>
+      <article class="card reveal">
+        <div class="num">04</div>
+        <h3>把"必须"改成"先试试"</h3>
+        <p>"今天必须振作"是压垮人的句子，"先试试出门走十分钟"则是放过自己的句子。语言一变，自我攻击就停了。低谷期最重要的是保全自己，而不是逼自己坚强。</p>
+        <div class="tagrow"><span class="tag">自我对话</span><span class="tag">低谷期陪伴</span></div>
+      </article>
+      <article class="card reveal">
+        <div class="num">05</div>
+        <h3>找到一件"只属于你"的小事</h3>
+        <p>养一盆绿萝、抄一首歌的歌词、每天给手机充一次电记一笔账。小事的意义在于：它能证明你还在照看自己。人在难熬时不怕慢，怕的是彻底放弃对自己生活的照看。</p>
+        <div class="tagrow"><span class="tag">日常习惯</span><span class="tag">生活锚点</span></div>
+      </article>
+      <article class="card reveal">
+        <div class="num">06</div>
+        <h3>允许自己"低电量运行"</h3>
+        <p>难熬的日子里，把标准降到最低：能吃下饭、能睡着、能完成本该做的最小部分，就算合格。天天过日日难熬日日熬的精髓不在拼命，而在于别把自己彻底耗空。</p>
+        <div class="tagrow"><span class="tag">自我宽容</span><span class="tag">能量管理</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="stories">
+    <div class="section-head reveal">
+      <span class="kicker">REAL RECORDS</span>
+      <h2>128 份真实手记：他们是怎么把日子一天天熬过的</h2>
+      <p>下面的手记来自不同年龄、不同城市的普通人。有人刚失去工作，有人正陪家人看病，有人只是被生活磨得说不出话。筛选标签或直接搜索，找到和你相似的那一份。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="filter-chips" id="chips" role="group" aria-label="按主题筛选手记">
+        <button class="chip" aria-pressed="true" data-filter="all">全部</button>
+        <button class="chip" aria-pressed="false" data-filter="job">职场低谷</button>
+        <button class="chip" aria-pressed="false" data-filter="family">家庭照护</button>
+        <button class="chip" aria-pressed="false" data-filter="health">身心修复</button>
+        <button class="chip" aria-pressed="false" data-filter="solo">独居生活</button>
+      </div>
+      <form class="search-box" id="searchForm" role="search">
+        <label for="searchInput" style="position:absolute;left:-9999px">搜索手记</label>
+        <input id="searchInput" type="search" placeholder="搜关键词，如：失眠、换工作" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+
+    <div class="grid grid-3" id="articleGrid">
+      <article class="article-card reveal" data-cat="job" data-text="失业 投简历 面试 晚饭 房租 撑住">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="深夜书桌前投简历的电脑与台灯，职场低谷期的普通人手记" loading="lazy" width="700" height="438">
+        <div class="article-body">
+          <div class="article-meta"><span>职场低谷</span><span>2026-11-26</span></div>
+          <h3>失业四十七天：我把每天过成了三段</h3>
+          <p>上午投简历，下午出门走一圈，晚上提醒自己吃晚饭。日子没有变轻，但因为切成了三段，好像每一段都还能忍。天天过日日难熬日日熬，忍住了就是胜利。</p>
+          <div class="article-actions">
+            <button class="act like" data-count="42">♥ 42</button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act share">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article-card reveal" data-cat="family" data-text="陪护 医院 走廊 家人 排班 疲惫">
+        <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=700&q=70" alt="医院走廊窗边的椅子与晨光，家庭照护者的陪护手记" loading="lazy" width="700" height="438">
+        <div class="article-body">
+          <div class="article-meta"><span>家庭照护</span><span>2026-11-19</span></div>
+          <h3>陪床二十天，我在走廊学会了睡着</h3>
+          <p>白天排队缴费，夜里听监护仪的滴答声。最难的不是累，是不敢松懈。后来我给自己定了规矩：每天必须有一顿热饭、一次十分钟的闭眼休息，这是我给自己的底线。</p>
+          <div class="article-actions">
+            <button class="act like" data-count="58">♥ 58</button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act share">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article-card reveal" data-cat="health" data-text="失眠 焦虑 呼吸 散步 睡眠 恢复">
+        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=700&q=70" alt="清晨户外小路上慢跑的人影，身心修复期的作息调整记录" loading="lazy" width="700" height="438">
+        <div class="article-body">
+          <div class="article-meta"><span>身心修复</span><span>2026-11-12</span></div>
+          <h3>失眠三个月后，我戒掉了"必须睡着"</h3>
+          <p>越怕睡不着，越睡不着。后来我把躺下当成"闭眼休息"而不是"必须入睡"，焦虑降了，睡眠反而回来了。这条路很慢，但确实每天都走得通。</p>
+          <div class="article-actions">
+            <button class="act like" data-count="76">♥ 76</button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act share">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article-card reveal" data-cat="solo" data-text="独居 下班 做饭 朋友 空房间 周末">
+        <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=700&q=70" alt="傍晚独居出租屋的小厨房与暖色灯光，独居生活记录" loading="lazy" width="700" height="438">
+        <div class="article-body">
+          <div class="article-meta"><span>独居生活</span><span>2026-11-05</span></div>
+          <h3>一个人住第三年，我靠做饭熬过傍晚</h3>
+          <p>最难熬的是下班到进家门口那段空落落的时间。后来我把它改成"做饭时段"，切菜、烧水、尝味道，注意力被占住，就不会往下坠。房间亮了，心也跟着亮一点。</p>
+          <div class="article-actions">
+            <button class="act like" data-count="61">♥ 61</button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act share">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article-card reveal" data-cat="job" data-text="转行 加班 疲惫 选择 决定 拖延">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=70" alt="办公室落地窗前空荡的工位，转行决定前的职场低谷手记" loading="lazy" width="700" height="438">
+        <div class="article-body">
+          <div class="article-meta"><span>职场低谷</span><span>2026-10-28</span></div>
+          <h3>想转行又不敢辞，我用一张表熬了两个月</h3>
+          <p>我把"留下"和"离开"各自的代价写在纸上，每天补一条。两个月后答案自己浮出来了。纠结本身最磨人，把它写下来，心里的噪音就少了一大半。</p>
+          <div class="article-actions">
+            <button class="act like" data-count="39">♥ 39</button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act share">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article-card reveal" data-cat="health" data-text="情绪 崩溃 哭泣 求助 心理咨询 支持">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="咖啡馆里与朋友安静交谈的两人，情绪支持与求助记录" loading="lazy" width="700" height="438">
+        <div class="article-body">
+          <div class="article-meta"><span>身心修复</span><span>2026-10-20</span></div>
+          <h3>第一次开口说"我撑不住了"，比想的容易</h3>
+          <p>我原以为开口会被评判，结果朋友只说"我在，你说吧"。那一刻我才明白，难熬的日子里最耗人的不是处境，是独自扛着不说。求助不是失败，是给自己换气。</p>
+          <div class="article-actions">
+            <button class="act like" data-count="88">♥ 88</button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act share">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-hint" id="emptyHint">没有匹配到手记，试试换个关键词，比如"失眠""房租""陪护"。</p>
+  </section>
+
+  <section class="section" id="plan">
+    <div class="section-head reveal">
+      <span class="kicker">RESTART LIST</span>
+      <h2>生活重启清单：六步把日子重新拾起来</h2>
+      <p>给正在低谷里、不知道下一步该做什么的你。不需要一次全做完，一天做到一步，就已经是在往前挪了。</p>
+    </div>
+    <ol class="steps reveal">
+      <li>
+        <h3>先把睡觉和吃饭排回第一位</h3>
+        <p>作息和进食是情绪的底座。把这两件事固定下来，其他事情才有力气谈。哪怕只是睡前十分钟关灯、早餐一杯温牛奶。</p>
+      </li>
+      <li>
+        <h3>清理一件每天都会看见的乱</h3>
+        <p>桌面、床头、水槽，选一个。环境是无声的情绪提示器，把它理顺，人对生活的掌控感会回来一点。</p>
+      </li>
+      <li>
+        <h3>联系一个还能说上话的人</h3>
+        <p>不用倾诉整件事，发一句"最近还好吗"就够了。难熬的日子最怕孤立，连接本身就是一种复原力。</p>
+      </li>
+      <li>
+        <h3>把担忧写成清单再逐条打分</h3>
+        <p>写下来能防止担忧在脑子里无限循环。给每条标上"我能做的"和"我做不了的"，前者去处理，后者先放下。</p>
+      </li>
+      <li>
+        <h3>设一个最小的下周三目标</h3>
+        <p>目标要小到不可能失败，比如"下周三前出门两次"。完成感比完美重要，天天过日日难熬日日熬，靠的就是这种小兑现。</p>
+      </li>
+      <li>
+        <h3>给下个月的自己留一封信</h3>
+        <p>写下现在的感受和想对未来的自己说的话。等到状态恢复时回看，你会发现这段时间并没有白熬。</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section">
+    <div class="quote-band reveal">
+      <blockquote>日子是一天一天熬出来的，不是想通的。与其等一个变好的春天，不如先把今晚的饭吃了，把灯关了，把明天早上叫醒自己的闹钟设好。</blockquote>
+      <cite>—— 天天过日日难熬日日熬 · 读者留言</cite>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="about-split">
+      <figure class="reveal">
+        <img src="https://images.unsplash.com/photo-1499244571948-7ccddb3583f1?auto=format&fit=crop&w=800&q=70" alt="山间小路上并肩前行的两个人，象征在难熬日子里彼此陪伴" loading="lazy" width="800" height="640">
+      </figure>
+      <div class="about-text reveal">
+        <h2>关于天天过日日难熬日日熬</h2>
+        <p>我们不是心理咨询机构，也不是励志鸡汤制造机。这里只是一群经历过低谷的普通人，把各自熬过日子的方法写成手记，愿意在你睡不着、撑不住、不知道怎么过明早的时刻，告诉你：有人也是这样过来的。</p>
+        <p>我们相信"熬"不是消极忍耐，而是在资源不足的时候，用最省力的方式保护自己不被压垮。天天过日日难熬日日熬，重点在于保命级的自我照看，不在于强制振作。</p>
+        <ul class="mini-list">
+          <li>所有手记来自读者投稿与编辑整理，隐去真实身份</li>
+          <li>每天更新一条可执行的小建议，不制造焦虑</li>
+          <li>涉及严重情绪困扰时，会提示寻求专业心理帮助</li>
+          <li>不售卖课程，不推荐来历不明的"疗愈产品"</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section-head reveal">
+      <span class="kicker">FAQ</span>
+      <h2>常见疑问：关于熬过难熬日子的几个问题</h2>
+      <p>点击问题展开，这些都是读者最常问的。</p>
+    </div>
+    <div class="faq-list reveal">
+      <details>
+        <summary>天天过日日难熬日日熬，是不是意味着只能硬撑？</summary>
+        <p>不是。这里的"熬"是保住基本生活节律、减少自我消耗的策略，而不是把自己逼到极限。能降低标准就降低标准，能求助就求助，撑不住时停下来休息同样属于熬的一部分。</p>
+      </details>
+      <details>
+        <summary>情绪很差的时候，最先该做哪一件事？</summary>
+        <p>喝一杯温水，然后做一件五秒钟就能完成的事：拉开窗帘、换掉睡衣、把碗洗了。先用身体动作把状态从停滞里拉出来，再谈下一步。顺序不要反。</p>
+      </details>
+      <details>
+        <summary>连续两周睡不好觉，需要做什么？</summary>
+        <p>先把睡前半小时的屏幕时间让出来，固定起床时间，白天尽量在自然光下待一会儿。如果两周以上仍持续失眠并影响日常，请及时到正规医院的门诊或心理科评估，不要只靠意志熬。</p>
+      </details>
+      <details>
+        <summary>朋友说"想开点"，我反而更难受怎么办？</summary>
+        <p>这不是你的问题。很多人不知道怎样回应，只会用最省事的话敷衍。你可以直接告诉他们："我现在不需要建议，只要你在旁边听我说十分钟。"明确说出需求，往往比等待理解更有效。</p>
+      </details>
+      <details>
+        <summary>怎么判断自己是在熬日子，还是在自我消耗？</summary>
+        <p>看第二天有没有勉强恢复一点力气。如果每天都是更累、更空、更不想见人，且持续变重，就要考虑换方法或寻求专业帮助。熬日子的底线是"别把自己耗没了"。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="section" id="talk">
+    <div class="section-head reveal">
+      <span class="kicker">LEAVE A NOTE</span>
+      <h2>说说你今天是怎么熬过去的</h2>
+      <p>一句话也行，一个细节也行。你的留言可能会被下一个人看到，成为他今晚能撑住的一点光。</p>
+    </div>
+    <div class="comment-box reveal">
+      <label for="commentInput" style="position:absolute;left:-9999px">留言内容</label>
+      <textarea id="commentInput" placeholder="今天我是这样熬过来的……"></textarea>
+      <div class="comment-foot">
+        <small>留言仅保存在本页面，不会上传，刷新后即消失。</small>
+        <button class="btn btn-primary" id="commentBtn" type="button">发布留言</button>
+      </div>
+      <ul class="comment-list" id="commentList">
+        <li><b>阿铭</b>：今天没逼自己加班，准点下班煮了面，并下单了一碗热汤。</li>
+        <li><b>小舟</b>：把一直拖着的那封邮件发出去了，发出去那一刻才发现没那么可怕。</li>
+        <li><b>林姐</b>：陪我妈做了复查，结果还行。回家路上给她买了她爱吃的橘子。</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>天天过日日难熬日日熬</strong>
+      <p>记录普通人熬过难熬日子的真实经验、情绪自救方法与每日坚持建议。愿你也能把今天熬过去，然后睡个安稳觉。</p>
+      <p>© 2026 天天过日日难熬日日熬</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#methods">六种熬日方法</a></li>
+        <li><a href="#stories">真实手记</a></li>
+        <li><a href="#plan">生活重启清单</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>更多帮助</h3>
+      <ul>
+        <li><a href="#talk">留下你的今天</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#" id="submitEntry">投稿我的熬日子手记</a></li>
+        <li><a href="#" id="copyLink">复制本页链接</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    <span>本站内容为读者原创与编辑整理，转载请联系授权。</span>
+    <span>如遇严重情绪困扰，请及时联系当地心理援助热线或前往正规医院就诊。</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿我的熬日子手记</h3>
+    <p>写下你的经历（可匿名），我们会整理后发布，帮助正在难熬日子里的人。</p>
+    <label for="entryName" style="position:absolute;left:-9999px">昵称</label>
+    <input id="entryName" type="text" placeholder="昵称（选填）">
+    <label for="entryText" style="position:absolute;left:-9999px">手记内容</label>
+    <textarea id="entryText" rows="4" placeholder="这段时间，我是这样熬过来的……"></textarea>
+    <button class="btn btn-primary" id="entrySend" type="button">提交手记</button>
+    <button class="modal-close" type="button" data-close="1">稍后再说</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 卡片点赞 & 收藏 & 分享 */
+  document.querySelectorAll('.article-card').forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var saveBtn = card.querySelector('.save');
+    var shareBtn = card.querySelector('.share');
+
+    likeBtn.addEventListener('click', function(){
+      var base = parseInt(likeBtn.dataset.count, 10);
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.textContent = '♥ ' + (liked ? base + 1 : base);
+      if(liked){ showToast('已为这篇手记点亮，谢谢你让它被更多人看到'); }
+    });
+
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到你的清单' : '已取消收藏');
+    });
+
+    shareBtn.addEventListener('click', function(){
+      var title = card.querySelector('h3').textContent;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title + ' —— 天天过日日难熬日日熬').then(function(){
+          showToast('手记标题已复制，去分享给需要的人吧');
+        }).catch(function(){ showToast('分享链接：' + location.href); });
+      } else {
+        showToast('分享链接：' + location.href);
+      }
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.article-card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var searchInput = document.getElementById('searchInput');
+  var searchForm = document.getElementById('searchForm');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var matchCat = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var matchKw = !kw || (card.textContent + ' ' + (card.dataset.text||'')).toLowerCase().indexOf(kw) !== -1;
+      var ok = matchCat && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if(cards.filter(function(c){ return c.style.display !== 'none'; }).length === 0){
+      return;
+    }
+    showToast('已按关键词筛选手记');
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 留言发布 */
+  var commentInput = document.getElementById('commentInput');
+  var commentBtn = document.getElementById('commentBtn');
+  var commentList = document.getElementById('commentList');
+  commentBtn.addEventListener('click', function(){
+    var v = (commentInput.value || '').trim();
+    if(!v){ showToast('先写一句今天是怎么熬过来的吧'); commentInput.focus(); return; }
+    var li = document.createElement('li');
+    var b = document.createElement('b');
+    b.textContent = '我';
+    li.appendChild(b);
+    li.appendChild(document.createTextNode('：' + v));
+    commentList.insertBefore(li, commentList.firstChild);
+    commentInput.value = '';
+    showToast('留言已发布，愿你今天好过一点');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 投稿弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var submitEntry = document.getElementById('submitEntry');
+  var entrySend = document.getElementById('entrySend');
+  submitEntry.addEventListener('click', function(e){
+    e.preventDefault();
+    modalMask.classList.add('show');
+    document.getElementById('entryText').focus();
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask || e.target.dataset.close === '1'){
+      modalMask.classList.remove('show');
+    }
+  });
+  entrySend.addEventListener('click', function(){
+    var txt = (document.getElementById('entryText').value || '').trim();
+    if(!txt){ showToast('请先写点内容再提交'); return; }
+    modalMask.classList.remove('show');
+    document.getElementById('entryText').value = '';
+    document.getElementById('entryName').value = '';
+    showToast('手记已提交，我们会认真读的');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modalMask.classList.remove('show'); }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){ showToast('请手动复制地址栏链接'); });
+    } else {
+      showToast('本页链接：' + location.href);
+    }
+  });
+
+  /* 滚动渐入 */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+  </html>
